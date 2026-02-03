@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">KCMIT app</string>
+    <string name="login_as_client">Log in as Client</string>
+    <string name="enter_your_password">Enter your password</string>
+    <string name="password">Password</string>
+    <string name="enter_your_email">Enter your email</string>
+    <string name="email">Email</string>
+</resources>
